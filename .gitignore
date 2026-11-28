@@ -1,2 +1,19 @@
-#environment 
-/.env
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+*.env
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Model files
+*.h5
+*.pt
+*.pth
+
